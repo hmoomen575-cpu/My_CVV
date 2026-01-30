@@ -1,0 +1,161 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+overflow-x:hidden;
+}
+
+/* Navbar */
+nav{
+position:fixed;
+width:100%;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.3);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav h2{
+color:#00f7ff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00f7ff;
+}
+
+/* Hero */
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 10%;
+}
+
+.hero-text h1{
+font-size:50px;
+}
+
+.hero-text span{
+color:#00f7ff;
+}
+
+.typing{
+color:#00f7ff;
+font-size:25px;
+margin-top:10px;
+}
+
+.hero img{
+width:320px;
+border-radius:50%;
+border:5px solid #00f7ff;
+box-shadow:0 0 40px #00f7ff;
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+}
+
+/* Sections */
+section{
+padding:100px 10%;
+}
+
+.section-title{
+font-size:35px;
+margin-bottom:40px;
+color:#00f7ff;
+}
+
+/* Cards */
+.card{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+transition:.4s;
+margin-bottom:30px;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #00f7ff;
+}
+
+/* Skills */
+.skill{
+margin-bottom:20px;
+}
+
+.skill p{
+margin-bottom:5px;
+}
+
+.progress{
+width:100%;
+background:#333;
+border-radius:20px;
+overflow:hidden;
+}
+
+.progress-bar{
+height:10px;
+background:#00f7ff;
+width:0;
+transition:2s;
+}
+
+/* Contact */
+.contact a{
+display:block;
+margin:10px 0;
+color:white;
+text-decoration:none;
+}
+
+.contact a:hover{
+color:#00f7ff;
+}
+
+/* Certificate */
+.cert img{
+width:100%;
+border-radius:20px;
+transition:.4s;
+}
+
+.cert img:hover{
+transform:scale(1.05);
+box-shadow:0 0 40px #00f7ff;
+}
+
+/* Responsive */
+@media(max-width:900px){
+.hero{
+flex-direction:column;
+text-align:center;
+}
+.hero img{
+margin-top:30px;
+}
+}
